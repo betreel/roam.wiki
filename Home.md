@@ -5,12 +5,12 @@ The code and its technical docs are in the [repository](https://github.com/larki
 
 Roam was specified over four deliverables in SE 463 (Software Requirements Specification and Analysis), as Specification Group 3.
 
-| Deliverable | What's in it |
+| Deliverable | What it is |
 |---|---|
-| [D1](https://betreel.github.io/se463/d1.pdf) | The product, its abstract and the shared interface entities. |
-| [D2](https://betreel.github.io/se463/d2.pdf) | An updated abstract, the domain model and world diagram, and the first use case model. |
-| [D3](https://betreel.github.io/se463/d3.pdf) | The full specification: domain model, use cases, and the assumptions, exceptions and variations for each area of the app. |
-| [D4](https://betreel.github.io/se463/d4.pdf) | The user manual: every use case written as steps with screenshots, plus the domain and use case models and the assumptions, exceptions and variations. |
+| [D1](https://betreel.github.io/se463/d1.pdf) | Domain model with world diagram: the entities in Roam's world, split into the environment, the system and the interface between them, with the abstract they come from. |
+| [D2](https://betreel.github.io/se463/d2.pdf) | Use case model: each of Roam's features as a one-sentence use case, and the actors who use it. |
+| [D3](https://betreel.github.io/se463/d3.pdf) | Assumptions, exceptions and variations: what must be true of the world for the use cases to work, what can make them fail, and the other ways each can be done. |
+| [D4](https://betreel.github.io/se463/d4.pdf) | First draft specification: the complete requirements for Roam, written as a user's manual. |
 
 ## SE 490
 
