@@ -14,7 +14,7 @@ Roam was specified over four deliverables in SE 463 (Software Requirements Speci
 
 ## SE 490
 
-The three presentations we gave in SE 490, the first term of the capstone. Each was assessed on the same rubric: problem definition, technical engagement, stakeholder engagement, communication, and the plan.
+The three presentations we gave in SE 490, the first term of the capstone.
 
 | Presentation | What it is |
 |---|---|
