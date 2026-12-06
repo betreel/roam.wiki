@@ -3,8 +3,6 @@ The code and its technical docs are in the [repository](https://github.com/larki
 
 ## SE 463
 
-Roam was specified over four deliverables in SE 463 (Software Requirements Specification and Analysis), as Specification Group 3.
-
 | Deliverable | What it is |
 |---|---|
 | [D1](https://betreel.github.io/se463/d1.pdf) | Domain model with world diagram: the entities in Roam's world, split into the environment, the system and the interface between them, with the abstract they come from. |
