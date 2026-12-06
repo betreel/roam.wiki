@@ -1,5 +1,5 @@
 Roam's course work: the requirements specification we wrote in SE 463 and the capstone presentations we gave in SE 490.
-The code and its technical docs are in the [repository](https://github.com/larkindaniel/roam).
+The code and its technical docs are in the [repository](https://github.com/betreel/roam).
 
 ## SE 463
 
