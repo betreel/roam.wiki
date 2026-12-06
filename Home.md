@@ -12,8 +12,6 @@ The code and its technical docs are in the [repository](https://github.com/larki
 
 ## SE 490
 
-The three presentations we gave in SE 490, the first term of the capstone.
-
 | Presentation | What it is |
 |---|---|
 | [Pitch](https://betreel.github.io/se490/pitch.pdf) | Proposing the project: the problem, why it matters, and the plan. Feedback only; it didn't count toward the grade. |
