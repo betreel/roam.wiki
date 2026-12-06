@@ -14,10 +14,10 @@ Roam was specified over four deliverables in SE 463 (Software Requirements Speci
 
 ## SE 490
 
-The presentations we gave in SE 490, the first term of the capstone.
+The three presentations we gave in SE 490, the first term of the capstone. Each was assessed on the same rubric: problem definition, technical engagement, stakeholder engagement, communication, and the plan.
 
-| Presentation | What's in it |
+| Presentation | What it is |
 |---|---|
-| [Pitch](https://betreel.github.io/se490/pitch.pdf) | The problem (the best travel advice comes from people you trust), how existing apps fall short, and our plan to test the content before building the app. |
-| [Milestone 1](https://betreel.github.io/se490/mid1.pdf) | The team and roles, user research on which features matter most, the architecture, seed data from exchange students, and the three-sprint plan. |
-| [Milestone 2](https://betreel.github.io/se490/mid2.pdf) | The sharpened problem, a demo of the app, the technical architecture, and usability results. |
+| [Pitch](https://betreel.github.io/se490/pitch.pdf) | Proposing the project: the problem, why it matters, and the plan. Feedback only; it didn't count toward the grade. |
+| [Milestone 1](https://betreel.github.io/se490/mid1.pdf) | The first progress check, including how we acted on the pitch feedback. |
+| [Milestone 2](https://betreel.github.io/se490/mid2.pdf) | The second progress check, acting on Milestone 1's feedback, with a demo of the app. |
