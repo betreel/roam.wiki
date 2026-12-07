@@ -17,4 +17,4 @@ The code and its technical docs are in the [repository](https://github.com/betre
 | [Pitch](https://betreel.github.io/se490/pitch.pdf) | Proposing the project: the problem, why it matters, and the plan. Feedback only; it didn't count toward the grade. |
 | [Milestone 1](https://betreel.github.io/se490/mid1.pdf) | The first progress check, including how we acted on the pitch feedback. |
 | [Milestone 2](https://betreel.github.io/se490/mid2.pdf) | The second progress check, acting on Milestone 1's feedback, with a demo of the app. |
-| [Final](https://betreel.github.io/se490/final.pdf) | The end-of-term presentation: the private beta, what testers reported, the performance work, and the plan for SE 491. |
+| [Final](https://betreel.github.io/se490/final.pdf) | The final progress check, acting on Milestone 2's feedback, with a demo of the app and the plan for SE 491. |
